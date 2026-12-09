@@ -1,0 +1,84 @@
+/* Estilos generales */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, Helvetica, sans-serif; color: #172027; min-height: 100vh; display: flex; flex-direction: column; }
+a { color: inherit; text-decoration: none; }
+/* Cabecera y navegación */
+.cabecera { display: flex; align-items: center; justify-content: space-between; gap: 30px; padding: 5px 2% 5px 3.5%; background: #fff; min-height: 64px; }
+.logo { width: 100px; display: block; }
+nav { display: flex; justify-content: space-evenly; align-items: center; flex: 1; gap: 20px; }
+nav a { font-size: 14px; font-weight: 500; transition: color .2s; }
+nav a:hover { color: #c62828; }
+.usuario { display: flex; }
+/* Portada principal */
+main { flex: 1; display: flex; }
+.portada { position: relative; width: 100%; min-height: 60vw; display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; padding: 22px 2.8%; background: url('img/concesionario.webp') center bottom / 100% auto no-repeat, linear-gradient(110deg, #aab9ce, #dce5ed); }
+.bienvenida h1 { font-family: 'Trebuchet MS', Arial, sans-serif; font-size: clamp(24px, 3vw, 46px); font-weight: 600; font-variant: small-caps; letter-spacing: 1px; }
+.bienvenida p { font-family: 'Trebuchet MS', Arial, sans-serif; font-size: clamp(16px, 1.9vw, 28px); margin-top: 5px; }
+.buscador { display: flex; align-items: center; border: 1px solid #65717c; border-radius: 6px; background: #ffffff25; padding: 7px; width: 245px; flex-shrink: 0; }
+.buscador input { width: 100%; min-width: 0; border: none; background: transparent; font-size: 15px; outline: none; }
+.buscador button { border: none; background: transparent; cursor: pointer; color: #26333e; display: flex; }
+/* Pie de página */
+.pie { background: #1c2630; color: #f1f3f5; padding: 4% 4% 12px; }
+.informacion { display: flex; gap: 8%; }
+.informacion section { min-width: 120px; }
+.informacion h2 { font-size: 14px; margin-bottom: 10px; }
+.informacion a, .informacion address { display: block; font-size: 12px; font-style: normal; color: #b0b8c0; line-height: 1.9; }
+.informacion a:hover { color: white; text-decoration: underline; }
+.redes { display: flex; justify-content: flex-end; align-items: center; gap: 12px; margin-top: 22px; }
+.redes a { font-weight: bold; font-size: 18px; line-height: 20px; text-align: center; }
+.instagram { color: #e1306c; } .twitter { color: #fff; } .youtube { background: #f00; color: white; border-radius: 5px; width: 28px; } .linkedin { background: #0077b5; color: white; width: 20px; border-radius: 2px; }
+a:focus-visible, button:focus-visible, .buscador:focus-within { outline: 2px solid #d34444; outline-offset: 3px; }
+/* Adaptación a móviles */
+@media (max-width: 768px) {
+    .cabecera { flex-wrap: wrap; gap: 12px; padding: 10px 4%; }
+    nav { order: 3; flex-basis: 100%; flex-wrap: wrap; gap: 14px; }
+    nav a { font-size: 12px; }
+    .portada { flex-direction: column; justify-content: flex-start; min-height: 420px; padding: 20px 4%; background-size: auto 70%, cover; }
+    .buscador { width: min(100%, 245px); }
+    .informacion { flex-wrap: wrap; gap: 24px; }
+    .pie { padding: 24px 4% 12px; }
+}
+
+/* Páginas interiores */
+body { color: #14181f; }
+.cabecera { min-height: 72px; border-bottom: 1px solid #e2e6ec; }
+.pie { background: #1c2533; min-height: 200px; }
+.contenido { display: block; padding: 48px 4.2%; min-height: 860px; }
+.contenido h1 { font-size: 40px; margin-bottom: 24px; }
+.filtros { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 40px; }
+.filtros input, .filtros select { padding: 12px 16px; border: 1px solid #e2e6ec; border-radius: 10px; background: white; color: #5b6573; font-size: 15px; min-width: 0; }
+.rejilla { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.coche { background: #0f1620; color: white; border-radius: 12px; overflow: hidden; min-height: 300px; }
+.foto { height: 200px; width: 100%; object-fit: cover; }
+.pendiente { background: #e2e6ec; color: #5b6573; display: flex; align-items: center; justify-content: center; }
+.datos { padding: 16px; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.datos h2 { font-size: 14px; font-weight: normal; margin-bottom: 4px; }
+.datos strong { font-size: 20px; }
+.datos span { font-size: 22px; }
+.servicios, .clientes, .instalaciones, .financiacion { display: flex; flex-direction: column; justify-content: center; }
+.servicios h1, .clientes h1, .instalaciones h1 { text-align: center; }
+.lista-servicios { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; }
+.servicio { width: calc((100% - 48px) / 3); padding: 40px 32px; text-align: center; border: 1px solid #e2e6ec; border-radius: 12px; }
+.icono { display: flex; justify-content: center; align-items: center; width: 56px; height: 56px; border-radius: 50%; background: #1c2533; color: white; font-size: 24px; margin: 0 auto 16px; }
+.servicio h2, .ventaja h2 { font-size: 18px; margin-bottom: 16px; }
+.servicio p, .ventaja p, .opinion p, .columnas p { color: #5b6573; line-height: 1.4; }
+.columnas { display: grid; grid-template-columns: 1fr 1.1fr; gap: 48px; align-items: start; }
+.ventaja, .calculadora, .opinion { border: 1px solid #e2e6ec; border-radius: 12px; padding: 24px; }
+.ventaja { margin-top: 20px; }
+.ventaja h2 { margin-bottom: 6px; }
+.calculadora { padding: 32px; }
+.calculadora label { display: flex; flex-wrap: wrap; justify-content: space-between; margin-bottom: 26px; font-size: 14px; }
+.calculadora input { width: 100%; margin-top: 12px; accent-color: #1c2533; }
+.resultado { background: #1c2533; color: white; padding: 28px; border-radius: 10px; }
+.resultado p { color: white; margin-bottom: 6px; }
+.resultado strong { font-size: 40px; }
+.galeria { display: flex; align-items: center; gap: 16px; }
+.galeria .foto { flex: 1; min-width: 0; height: 340px; border-radius: 12px; }
+.galeria button, .opinar { background: #1c2533; color: white; border: none; border-radius: 8px; padding: 14px; font-size: 18px; }
+.valoracion { text-align: center; margin-bottom: 24px; }
+.opinion h2 { display: flex; align-items: center; gap: 12px; font-size: 16px; }
+.avatar { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: #1c2533; color: white; }
+.opinion .estrellas { color: #d69b24; margin: 12px 0; }
+.opinar { align-self: center; margin-top: 24px; padding: 14px 28px; font-size: 16px; }
+@media (max-width: 800px) { .contenido { min-height: 0; padding: 36px 4%; } .rejilla, .filtros { grid-template-columns: repeat(2, 1fr); } .columnas { grid-template-columns: 1fr; } .servicio { width: 100%; } .galeria { flex-wrap: wrap; } .galeria .foto { flex-basis: 100%; } }
+@media (max-width: 480px) { .rejilla, .filtros { grid-template-columns: 1fr; } .contenido h1 { font-size: 30px; } .resultado strong { font-size: 28px; } }
