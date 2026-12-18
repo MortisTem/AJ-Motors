@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AJ Motors - Catálogo</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="catalogo.css">
+</head>
+<body>
+    <header>
+        <a href="index.html"><img class="logo" src="img/A.png" alt="AJ Motors"></a>
+        <nav>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="financiacion.html">Financiación</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="instalaciones.html">Instalaciones</a>
+            <a href="clientes.html">Clientes satisfechos</a>
+        </nav>
+        <img class="usuario" src="img/iconousuario.png" alt="Usuario">
+    </header>
+
+    <main class="catalogo">
+        <h1>Catálogo</h1>
+        <p class="texto-catalogo">Aquí puedes ver nuestros coches disponibles.</p>
+
+        <!-- Filtros -->
+        <div class="filtros">
+            <input type="text" placeholder="Buscador">
+            <select>
+                <option>Marca</option>
+                <option>Lamborghini</option>
+                <option>Pagani</option>
+                <option>BMW</option>
+                <option>Bugatti</option>
+                <option>McLaren</option>
+                <option>Porsche</option>
+            </select>
+            <select>
+                <option>Combustible</option>
+                <option>Gasolina</option>
+                <option>Híbrido</option>
+            </select>
+            <select>
+                <option>Precio</option>
+                <option>Menos de 500.000 €</option>
+                <option>Más de 500.000 €</option>
+            </select>
+        </div>
+
+        <!-- Botones de marcas -->
+        <div class="marcas">
+            <span>Todas</span>
+            <span>Lamborghini</span>
+            <span>Pagani</span>
+            <span>BMW</span>
+            <span>Bugatti</span>
+            <span>McLaren</span>
+            <span>Porsche</span>
+        </div>
+
+        <!-- Lista de coches -->
+        <div class="lista-coches">
+
+            <div class="coche">
+                <img src="img/coches/Lamborghini-Veneno-Roadster.png" alt="Lamborghini Veneno Roadster">
+                <div class="info-coche">
+                    <span class="marca">Lamborghini</span>
+                    <h3>Lamborghini Veneno Roadster</h3>
+                    <p class="precio">8.527.000 €</p>
+                    <div class="abajo">
+                        <a class="btn" href="financiacion.html">Financiar</a>
+                        <span class="estrella">☆</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="coche bmw">
+                <img src="img/coches/BMW-M4-Coupé-Competition.png" alt="BMW M4 Coupé Competition">
+                <div class="info-coche">
+                    <span class="marca">BMW</span>
+                    <h3>BMW M4 Coupé Competition</h3>
+                    <p class="precio">135.000 €</p>
+                    <div class="abajo">
+                        <a class="btn" href="financiacion.html">Financiar</a>
+                        <span class="estrella">☆</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="coche">
+                <img src="img/coches/McLaren-675LT.png" alt="McLaren 675LT">
+                <div class="info-coche">
+                    <span class="marca">McLaren</span>
+                    <h3>McLaren 675LT</h3>
+                    <p class="precio">420.000 €</p>
+                    <div class="abajo">
+                        <a class="btn" href="financiacion.html">Financiar</a>
+                        <span class="estrella">☆</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="coche">
+                <img src="img/coches/Porsche-911-GT3-RS.png" alt="Porsche 911 GT3 RS">
+                <div class="info-coche">
+                    <span class="marca">Porsche</span>
+                    <h3>Porsche 911 GT3 RS</h3>
+                    <p class="precio">286.000 €</p>
+                    <div class="abajo">
+                        <a class="btn" href="financiacion.html">Financiar</a>
+                        <span class="estrella">☆</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="coche">
+                <img src="img/coches/Pagani-Zonda-R.jpg" alt="Pagani Zonda R">
+                <div class="info-coche">
+                    <span class="marca">Pagani</span>
+                    <h3>Pagani Zonda R</h3>
+                    <p class="precio">8.657.000 €</p>
+                    <div class="abajo">
+                        <a class="btn" href="financiacion.html">Financiar</a>
+                        <span class="estrella">☆</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="coche">
+                <img class="imagen-bolide" src="img/coches/Bugatti-Bolide.jpg" alt="Bugatti Bolide">
+                <div class="info-coche">
+                    <span class="marca">Bugatti</span>
+                    <h3>Bugatti Bolide</h3>
+                    <p class="precio">4.000.000 €</p>
+                    <div class="abajo">
+                        <a class="btn" href="financiacion.html">Financiar</a>
+                        <span class="estrella">☆</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="informacion">
+            <div><h3>Sobre nosotros</h3><p>Quiénes somos</p><p>Nuestro equipo</p></div>
+            <div><h3>Dirección</h3><p>Av. del Motor, 25</p><p>28000 Madrid</p></div>
+            <div><h3>Contacto</h3><p>900 123 456</p><p>info@ajmotors.es</p></div>
+        </div>
+        <div class="redes">
+            <img class="instagram" src="img/Logo-Instagram.webp" alt="Instagram">
+            <img src="img/Logo-X.webp" alt="X">
+            <img src="img/Logo-Linkedin.png" alt="YouTube">
+            <img src="img/Logo-YouTube.png" alt="LinkedIn">
+        </div>
+    </footer>
+</body>
+</html>
