@@ -67,8 +67,13 @@ nav a:hover {
 }
 
 .bienvenida h1 {
-    font-size: 40px;
+    font-family: Arial, sans-serif;
+    font-size: clamp(34px, 4vw, 48px);
+    font-weight: 700;
     text-transform: uppercase;
+    letter-spacing: 1px;
+    line-height: 1.1;
+    color: #1c2533;
     margin-bottom: 10px;
 }
 
@@ -96,7 +101,6 @@ nav a:hover {
     font-size: 16px;
     outline: none;
 }
-
 
 .buscador img {
     width: 30px;

@@ -1,0 +1,90 @@
+.clientes {
+    min-height: 860px;
+    padding: 100px 60px;
+    background-color: white;
+}
+
+.clientes h1 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.valoracion {
+    text-align: center;
+    color: #ea4c1d;
+    font-size: 15px;
+    margin-bottom: 40px;
+}
+
+.lista-clientes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 25px;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.tarjeta-cliente {
+    width: 31%;
+    background-color: white;
+    border: 1px solid #e2e6ec;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.cliente-arriba {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.inicial {
+    width: 36px;
+    height: 36px;
+    background-color: #ea4c1d;
+    color: white;
+    border-radius: 50%;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cliente-arriba h3 {
+    font-size: 16px;
+    color: #14181f;
+}
+
+.estrellas {
+    color: #ea4c1d;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.comentario {
+    color: #5b6573;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.caja-boton {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.btn-opinion {
+    background-color: #ea4c1d;
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 14px;
+    display: inline-block;
+}
+
+.btn-opinion:hover {
+    background-color: #c93e14;
+}

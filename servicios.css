@@ -1,0 +1,52 @@
+.servicios {
+    min-height: 860px;
+    padding: 120px 60px;
+    background-color: white;
+}
+
+.servicios h1 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 45px;
+}
+
+.fila-servicios {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.tarjeta-servicio {
+    width: 30%;
+    background-color: #f6f7f9;
+    border-radius: 12px;
+    padding: 35px 25px;
+    text-align: center;
+}
+
+.icono {
+    width: 46px;
+    height: 46px;
+    background-color: #ea4c1d;
+    color: white;
+    border-radius: 50%;
+    margin: 0 auto 18px;
+    font-size: 22px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tarjeta-servicio h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+    color: #14181f;
+}
+
+.tarjeta-servicio p {
+    font-size: 14px;
+    color: #5b6573;
+    line-height: 21px;
+}
