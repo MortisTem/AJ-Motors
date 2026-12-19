@@ -1,6 +1,3 @@
-# Proyecto Grupal DIWEB - AJ Motors.
-Proyecto grupal de DIWEB
-
 # Proyecto DIWEB - AJ Motors
 
 Trabajo grupal para la asignatura **Diseño de Interfaces Web (DIWEB)** de 2º de Desarrollo de Aplicaciones Web (DAW).
