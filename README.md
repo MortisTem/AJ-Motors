@@ -6,7 +6,7 @@ Página web de un concesionario de coches de alta gama llamado **AJ Motors**, ma
 
 ## Autores
 
-- **Morris Tem** (compañero)
+- **Francisco Javier Alba Parra**
 - **Alejandro Gil Muñoz**
 
 ## Tecnologías utilizadas
