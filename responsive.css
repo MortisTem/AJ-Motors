@@ -1,0 +1,21 @@
+@media (max-width: 900px) {
+    header { flex-wrap: wrap; height: auto; padding: 10px 16px; }
+    nav { order: 3; width: 100%; flex-wrap: wrap; justify-content: center; gap: 10px 18px; }
+
+    .filtros, .fila-servicios, .galeria, .financiacion, .informacion { flex-direction: column; }
+
+    .coche, .tarjeta-cliente { width: 48%; }
+    .tarjeta-servicio, .info-financiacion, .calculadora, .galeria img { width: 100%; }
+
+    .catalogo, .servicios, .clientes, .financiacion, .instalaciones { padding: 40px 20px; }
+    footer { padding: 30px 20px 15px; }
+}
+
+@media (max-width: 600px) {
+    .coche, .tarjeta-cliente { width: 100%; }
+    .inicio { height: 600px; }
+    .buscador { position: static; width: auto; margin: 0 20px; background-color: white; }
+    .bienvenida { padding: 25px 20px; }
+    .bienvenida h1 { font-size: 30px; }
+    .bienvenida p { font-size: 20px; }
+}
