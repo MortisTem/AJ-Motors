@@ -1,4 +1,4 @@
-/*  generales */
+/* Estilos generales */
 * {
     margin: 0;
     padding: 0;
@@ -11,7 +11,7 @@ body {
     background-color: white;
 }
 
-/* cabeceraa */
+/* Cabecera */
 header {
     display: flex;
     justify-content: space-between;
@@ -25,6 +25,7 @@ header {
     width: 120px;
     height: auto;
 }
+
 nav {
     display: flex;
     justify-content: space-evenly;
@@ -50,60 +51,6 @@ nav a:hover {
 
 .usuario {
     width: 43px;
-}
-
-/* pagina de inicio */
-.inicio {
-    background-image: url("img/index.png");
-    background-size: 100% 100%;
-    background-position: center;
-    background-repeat: no-repeat;
-    height: 860px;
-    position: relative;
-}
-
-.bienvenida {
-    padding: 25px 40px;
-}
-
-.bienvenida h1 {
-    font-family: Arial, sans-serif;
-    font-size: clamp(34px, 4vw, 48px);
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    line-height: 1.1;
-    color: #1c2533;
-    margin-bottom: 10px;
-}
-
-.bienvenida p {
-    font-size: 25px;
-}
-
-/* Buscador */
-.buscador {
-    position: absolute;
-    top: 15px;
-    right: 15px;
-    display: flex;
-    align-items: center;
-    border: 1px solid #5b6573;
-    border-radius: 8px;
-    padding: 10px;
-    width: 274px;
-}
-
-.buscador input {
-    border: none;
-    background-color: transparent;
-    width: 100%;
-    font-size: 16px;
-    outline: none;
-}
-
-.buscador img {
-    width: 30px;
 }
 
 /* Pie de página */
@@ -134,7 +81,7 @@ footer {
     margin-bottom: 10px;
 }
 
-/* para redes */
+/* Redes sociales */
 .redes {
     display: flex;
     justify-content: flex-end;
@@ -151,128 +98,4 @@ footer {
     width: 40px;
     height: 40px;
     margin-right: -8px;
-}
-
-/* financiación */
-.financiacion {
-    min-height: 860px;
-    padding: 115px 60px;
-    display: flex;
-    gap: 48px;
-}
-
-.info-financiacion {
-    width: 48%;
-}
-
-.info-financiacion h1 {
-    font-size: 36px;
-    margin-bottom: 18px;
-}
-
-.info-financiacion > p {
-    color: #5b6573;
-    font-size: 16px;
-    line-height: 24px;
-    margin-bottom: 35px;
-}
-
-.ventajas {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-}
-
-.ventajas div {
-    background-color: #f6f7f9;
-    border-radius: 10px;
-    padding: 22px;
-}
-
-.ventajas h3 {
-    font-size: 17px;
-    margin-bottom: 8px;
-}
-
-.ventajas p {
-    color: #5b6573;
-    font-size: 14px;
-}
-
-.calculadora {
-    width: 52%;
-    background-color: #f6f7f9;
-    border-radius: 12px;
-    padding: 30px;
-}
-
-.calculadora h2 {
-    font-size: 24px;
-    margin-bottom: 25px;
-}
-
-.dato-calculadora {
-    margin-bottom: 25px;
-}
-
-.dato-calculadora div {
-    display: flex;
-    justify-content: space-between;
-    margin-bottom: 12px;
-}
-
-.dato-calculadora label {
-    font-size: 15px;
-    color: #5b6573;
-}
-
-.dato-calculadora strong {
-    font-size: 15px;
-}
-
-.dato-calculadora input {
-    width: 100%;
-}
-
-.resultado {
-    background-color: #1c2533;
-    color: white;
-    border-radius: 10px;
-    padding: 22px;
-    margin-top: 15px;
-}
-
-.resultado p {
-    font-size: 14px;
-    margin-bottom: 10px;
-}
-
-.resultado h2 {
-    font-size: 28px;
-    margin: 0;
-}
-
-/* instalaciones */
-.instalaciones {
-    min-height: 860px;
-    padding: 145px 60px;
-}
-
-.instalaciones h1 {
-    text-align: center;
-    font-size: 36px;
-    margin-bottom: 45px;
-}
-
-.galeria {
-    display: flex;
-    justify-content: center;
-    gap: 24px;
-}
-
-.galeria img {
-    width: 32%;
-    height: 340px;
-    object-fit: cover;
-    border-radius: 12px;
 }

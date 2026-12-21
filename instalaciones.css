@@ -1,0 +1,24 @@
+/* Instalaciones */
+.instalaciones {
+    min-height: 860px;
+    padding: 145px 60px;
+}
+
+.instalaciones h1 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 45px;
+}
+
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+}
+
+.galeria img {
+    width: 32%;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 12px;
+}
