@@ -1,0 +1,98 @@
+/* Financiación */
+.financiacion {
+    min-height: 860px;
+    padding: 115px 60px;
+    display: flex;
+    gap: 48px;
+}
+
+.info-financiacion {
+    width: 48%;
+}
+
+.info-financiacion h1 {
+    font-size: 36px;
+    margin-bottom: 18px;
+}
+
+.info-financiacion > p {
+    color: #5b6573;
+    font-size: 16px;
+    line-height: 24px;
+    margin-bottom: 35px;
+}
+
+.ventajas {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.ventajas div {
+    background-color: #f6f7f9;
+    border-radius: 10px;
+    padding: 22px;
+}
+
+.ventajas h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.ventajas p {
+    color: #5b6573;
+    font-size: 14px;
+}
+
+.calculadora {
+    width: 52%;
+    background-color: #f6f7f9;
+    border-radius: 12px;
+    padding: 30px;
+}
+
+.calculadora h2 {
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+.dato-calculadora {
+    margin-bottom: 25px;
+}
+
+.dato-calculadora div {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.dato-calculadora label {
+    font-size: 15px;
+    color: #5b6573;
+}
+
+.dato-calculadora strong {
+    font-size: 15px;
+}
+
+.dato-calculadora input {
+    width: 100%;
+}
+
+.resultado {
+    background-color: #1c2533;
+    color: white;
+    border-radius: 10px;
+    padding: 22px;
+    margin-top: 15px;
+}
+
+.resultado p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.resultado h2 {
+    font-size: 28px;
+    margin: 0;
+}
