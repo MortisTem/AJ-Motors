@@ -33,4 +33,5 @@ AJ-Motors/
 ├── catalogo.css          # Estilos específicos del catálogo
 ├── servicios.css         # Estilos específicos de servicios
 ├── clientes.css          # Estilos específicos de clientes
+├── responsive.css
 └── README.md
